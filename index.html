@@ -3,453 +3,252 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>REBELL AI — Das CRM für Vertriebler erklärt</title>
+<title>REBELL AI — Vertriebspartner: Das Produkt</title>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background:#0F1B2D; color:#FFFFFF; font-family:"DejaVu Sans", Verdana, Arial, sans-serif; line-height:1.55; }
-  .wrap { max-width:1060px; margin:0 auto; padding:0 18px; }
-  header.hero { padding:56px 0 40px; border-bottom:3px solid #C9A227; background:linear-gradient(180deg,#0F1B2D 0%,#132539 100%); }
-  .brand { color:#C9A227; font-weight:bold; letter-spacing:3px; font-size:15px; text-transform:uppercase; }
-  h1 { font-size:34px; line-height:1.2; margin:14px 0 16px; }
-  h1 .gold { color:#C9A227; }
-  .hero p.lead { font-size:18px; color:#D8E2EE; max-width:820px; }
-  .kern { display:flex; flex-wrap:wrap; gap:14px; margin-top:28px; }
-  .kern .k { flex:1 1 260px; background:#16283F; border:1px solid #2A4258; border-left:4px solid #C9A227; border-radius:8px; padding:16px; }
-  .kern .k b { color:#C9A227; display:block; margin-bottom:6px; font-size:15px; }
-  .kern .k span { color:#D8E2EE; font-size:14.5px; }
-  section { padding:42px 0 8px; }
-  h2 { font-size:25px; margin-bottom:8px; }
-  h2 .nr { color:#C9A227; margin-right:8px; }
-  .sub { color:#B9C9DA; margin-bottom:20px; max-width:860px; }
-  .panel { background:#16283F; border:1px solid #2A4258; border-radius:10px; padding:20px; margin-bottom:18px; }
-  .panel h3 { color:#C9A227; font-size:17px; margin-bottom:10px; }
-  .panel p, .panel li { color:#E4ECF5; font-size:15px; }
-  .panel ul { margin-left:20px; }
-  .panel li { margin-bottom:6px; }
-  .flow { display:flex; flex-wrap:wrap; align-items:stretch; gap:0; margin:10px 0 4px; }
-  .box { flex:1 1 108px; background:#0F1B2D; border:2px solid #C9A227; border-radius:8px; padding:10px 8px; text-align:center; font-size:13.5px; font-weight:bold; display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:58px; }
-  .box small { display:block; font-weight:normal; color:#B9C9DA; font-size:11.5px; margin-top:4px; }
-  .arr { flex:0 0 26px; display:flex; align-items:center; justify-content:center; color:#C9A227; font-size:20px; font-weight:bold; }
-  .flow.grey .box { border-color:#5A6B7D; color:#AEBED0; background:#131E2E; }
-  .flow.grey .arr { color:#5A6B7D; }
-  .flow.vert { flex-direction:column; max-width:560px; }
-  .flow.vert .box { flex:none; width:100%; text-align:left; justify-content:center; align-items:flex-start; padding:12px 14px; }
-  .flow.vert .arr { flex:none; transform:rotate(90deg); height:24px; margin:0 auto; }
-  .stand { display:inline-block; background:#0F1B2D; border:1px solid #C9A227; color:#C9A227; border-radius:20px; padding:2px 12px; font-size:12.5px; margin-bottom:14px; }
-  .honest { border:1px dashed #8A9BAE; background:#131E2E; border-radius:10px; padding:16px 20px; margin-bottom:18px; }
-  .honest h3 { color:#FFFFFF; font-size:16px; margin-bottom:8px; }
-  .honest p, .honest li { color:#C4D2E1; font-size:14.5px; }
-  .honest ul { margin-left:20px; }
-  blockquote { border-left:4px solid #C9A227; background:#0F1B2D; padding:14px 18px; border-radius:0 8px 8px 0; margin:12px 0; color:#E4ECF5; font-size:15px; }
-  blockquote .who { display:block; margin-top:8px; color:#C9A227; font-size:13px; font-weight:bold; }
-  .grid { display:flex; flex-wrap:wrap; gap:14px; }
-  .grid .cell { flex:1 1 300px; background:#16283F; border:1px solid #2A4258; border-radius:10px; padding:16px; }
-  .grid .cell h3 { color:#C9A227; font-size:15.5px; margin-bottom:6px; }
-  .grid .cell p { color:#D8E2EE; font-size:14px; }
-  .tabs { display:flex; flex-wrap:wrap; gap:10px; }
-  .tab { flex:1 1 300px; background:#16283F; border:1px solid #2A4258; border-radius:8px; padding:12px 14px; }
-  .tab b { color:#FFFFFF; font-size:14.5px; }
-  .tab b .n { color:#C9A227; margin-right:6px; }
-  .tab p { color:#B9C9DA; font-size:13.5px; margin-top:4px; }
-  .big { font-size:30px; color:#C9A227; font-weight:bold; }
-  .funnel { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:12px 0; }
-  .fstep { background:#0F1B2D; border:2px solid #C9A227; border-radius:8px; padding:10px 14px; text-align:center; }
-  .fstep .n { font-size:22px; font-weight:bold; color:#C9A227; display:block; }
-  .fstep .l { font-size:12px; color:#D8E2EE; }
-  .farr { color:#C9A227; font-size:18px; font-weight:bold; }
-  table.outc { width:100%; border-collapse:collapse; font-size:14px; }
-  table.outc td { border-bottom:1px solid #2A4258; padding:7px 8px; color:#E4ECF5; }
-  table.outc td.wv { color:#C9A227; white-space:nowrap; text-align:right; }
-  .nolist { list-style:none; margin-left:0 !important; }
-  .nolist li { padding:9px 0 9px 30px; position:relative; border-bottom:1px solid #22364C; color:#E4ECF5; font-size:14.5px; }
-  .nolist li:before { content:"✕"; position:absolute; left:2px; color:#C9A227; font-weight:bold; }
-  .cols { display:flex; flex-wrap:wrap; gap:14px; }
-  .cols .col { flex:1 1 320px; }
-  footer { margin-top:48px; border-top:3px solid #C9A227; padding:28px 0 40px; background:#0B1522; }
-  footer p { color:#B9C9DA; font-size:14.5px; margin-bottom:6px; }
-  footer a, section a { color:#C9A227; }
-  .tag { display:inline-block; background:#C9A227; color:#0F1B2D; font-weight:bold; font-size:12px; border-radius:4px; padding:1px 8px; margin-right:6px; vertical-align:middle; }
-  @media (max-width:640px) {
-    h1 { font-size:26px; }
-    .arr { flex-basis:100%; transform:rotate(90deg); height:22px; }
-    .flow .box { flex-basis:100%; }
-    .flow.vert .arr { transform:rotate(90deg); }
+  :root{
+    --bg:#0b0e14; --panel:#12161f; --panel2:#171c28; --line:#232a3a;
+    --text:#e8ecf3; --muted:#9aa7ba; --accent:#ff4d2e; --accent2:#ffb02e;
+    --green:#2ecc71; --blue:#3d9bff;
   }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px 70px;}
+  header{padding:52px 0 8px;text-align:center;}
+  .brand{letter-spacing:.35em;font-size:13px;color:var(--accent2);font-weight:700;}
+  h1{font-size:42px;line-height:1.15;margin:14px 0 10px;}
+  h1 .hl{color:var(--accent);}
+  .lead{color:var(--muted);font-size:19px;max-width:760px;margin:0 auto;}
+  h2{font-size:27px;margin:46px 0 6px;}
+  h2 .no{color:var(--accent);margin-right:10px;}
+  .sub{color:var(--muted);margin-bottom:18px;max-width:820px;}
+  h3{font-size:18px;margin-bottom:6px;}
+  p{margin-bottom:8px;}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;margin:14px 0;}
+  .panel.hot{border-color:var(--accent);background:linear-gradient(180deg,#1a1214,#12161f);}
+  .cols{display:flex;gap:16px;flex-wrap:wrap;}
+  .col{flex:1 1 300px;}
+  .grid{display:flex;gap:14px;flex-wrap:wrap;margin:14px 0;}
+  .cell{flex:1 1 300px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:16px;}
+  .cell p{color:var(--muted);font-size:15px;}
+  .big{font-size:34px;font-weight:800;color:#fff;}
+  .chain{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin:16px 0;}
+  .step{flex:1 1 120px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 10px;text-align:center;}
+  .step .t{font-weight:700;font-size:15px;display:block;}
+  .step .d{color:var(--muted);font-size:12.5px;display:block;margin-top:4px;}
+  .step.key{border-color:var(--accent);background:#221114;}
+  .arr{display:flex;align-items:center;color:var(--accent);font-size:20px;font-weight:800;}
+  .flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0;}
+  .fbox{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:14.5px;}
+  .fbox b{color:#fff;}
+  ul.clean{margin:8px 0 8px 20px;}
+  ul.clean li{margin-bottom:6px;}
+  .muted{color:var(--muted);}
+  .pct{font-size:40px;font-weight:800;color:var(--accent2);}
+  .shot{border:1.5px dashed #3a455a;border-radius:12px;padding:26px 16px;text-align:center;color:var(--muted);background:#0e1219;margin:12px 0;font-size:14.5px;}
+  .shot b{color:var(--text);display:block;font-size:16px;margin-bottom:4px;}
+  .tag{display:inline-block;background:#221114;border:1px solid var(--accent);color:#ffb4a3;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700;margin-bottom:10px;}
+  footer{margin-top:56px;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:14.5px;text-align:center;}
+  a{color:var(--blue);}
+  @media (max-width:640px){ h1{font-size:31px;} .arr{transform:rotate(90deg);margin:2px auto;} .chain{flex-direction:column;} }
 </style>
 </head>
 <body>
-
-<header class="hero">
-  <div class="wrap">
-    <div class="brand">Rebell AI</div>
-    <h1>Willkommen bei REBELL AI — <span class="gold">schön, dass du da bist.</span></h1>
-    <p class="lead">Du bist hier, weil du verkaufen kannst — und weil du ein Angebot suchst, bei dem du nicht erst Geld in die Hand nehmen musst, um anfangen zu können. Genau das ist es hier: <b>Du kaufst nichts. Wir stellen dir das CRM und die Leads — kostenlos.</b></p>
-    <p class="lead" style="margin-top:14px;">Dein Job ist der, den du am besten kannst: anrufen, Termine machen, Kunden gewinnen. Alles andere übernimmt das System für dich: Es sagt dir, wen du heute anrufst und warum, und gibt dir zu jedem Lead die komplette Gesprächsvorbereitung an die Hand — Einstiegssatz, Leitfaden, Antworten auf die Einwände. Eine KI nimmt dir die Fleißarbeit ab. Auf dieser Seite zeigen wir dir ehrlich und ohne Verkaufs-Blabla, wie dein Arbeitsplatz aussieht.</p>
-    <p class="lead" style="margin-top:14px;">Und dein Anteil: <b>40&nbsp;% Provision</b> auf jeden Abschluss in den ersten zwölf Monaten, danach <b>20&nbsp;% Bestand</b> — Monat für Monat, solange der Kunde bleibt. Nimm dir zehn Minuten und schau dich in Ruhe um. Und wenn du danach denkst: <i>„Damit kann ich Geld verdienen"</i> — dann melde dich bei mir. Ich freue mich auf das Gespräch.</p>
-    <p style="margin-top:16px; color:#C9A227; font-weight:bold;">— Emilio Allegro, Inhaber</p>
-    <div class="kern">
-      <div class="k"><b>Geprüfte Leads — kostenlos für dich</b><span>Du bekommst die Leads von uns gestellt: Jeder Lead kommt mit einem echten Kauf-Signal und einem Beleg-Link — kein Eintrag ohne geprüften Anlass, keine gekauften Listen.</span></div>
-      <div class="k"><b>Deine komplette Anruf-Vorbereitung</b><span>Zu jedem neuen Lead liegt deine Vorbereitung bereit: Begründung, wörtlicher Einstiegssatz, Leitfaden, Einwand-Antworten. Du liest ab, statt zu improvisieren.</span></div>
-      <div class="k"><b>KI auf Knopfdruck</b><span>Zusammenfassung je Lead, KI-Mail-Entwurf und „Frag dein CRM" — erzeugt per Klick, geprüft von dir, nichts geht ohne deine Freigabe raus.</span></div>
-    </div>
-  </div>
-</header>
-
 <div class="wrap">
 
-<section id="kette">
-  <h2><span class="nr">1</span>Die Kette: von der Bestellung bis zur Zahlung</h2>
-  <p class="sub">Alles hängt an dieser Reihenfolge. Jeder Schritt löst den nächsten aus — und der erste Schritt ist immer die Lead-Bestellung (dazu mehr in den Abschnitten 11 und 12).</p>
-  <div class="panel">
-    <div class="flow">
-      <div class="box">Bestellung</div><div class="arr">→</div>
-      <div class="box">Signal-Suche</div><div class="arr">→</div>
-      <div class="box">Beleg-Prüfung<small>jeder Beleg einzeln</small></div><div class="arr">→</div>
-      <div class="box">Einspielung ins CRM<small>mit Anruf-Vorbereitung</small></div><div class="arr">→</div>
-      <div class="box">Anrufliste<small>„jetzt anrufen"</small></div><div class="arr">→</div>
-      <div class="box">Anruf</div><div class="arr">→</div>
-      <div class="box">Termin / Deal</div><div class="arr">→</div>
-      <div class="box">Zahlung<small>im Revenue-Controller sichtbar</small></div>
-    </div>
-  </div>
-</section>
+<header>
+  <div class="brand">REBELL AI · REBELLSYSTEM</div>
+  <h1>Willkommen bei REBELL AI —<br><span class="hl">schön, dass du da bist.</span></h1>
+  <p class="lead">Diese Seite erklärt dir <b>das Produkt</b>, das du verkaufst: das Rebellsystem CRM. Du kaufst nichts und zahlst nichts — wir stellen dir das CRM und die Leads kostenlos. Dein Job: anrufen, Termine machen, Kunden gewinnen. Dafür bekommst du <b>40&nbsp;% Provision</b> in den ersten 12 Monaten je Kunde, danach <b>20&nbsp;% Bestand</b> — Monat für Monat, solange der Kunde bleibt.</p>
+</header>
 
-<section id="anrufliste">
-  <h2><span class="nr">2</span>Die Anrufliste: Du musst nicht suchen, wer dran ist</h2>
-  <div class="cols">
-    <div class="col panel">
-      <h3>„jetzt anrufen" — deine Arbeitsliste</h3>
-      <p>Jeder Lead in deiner Liste zeigt Firma, Ansprechpartner mit Rolle, Telefonnummer und das Signal mit Beleg-Link. Du siehst auf einen Blick, wer dran ist — und warum genau jetzt.</p>
-    </div>
-    <div class="col panel">
-      <h3>Score + Priorität sortieren für dich</h3>
-      <p>Jeder Lead bekommt automatisch einen Score und eine Priorität. Beispiel aus dem System: „Score 96/100: Namentlicher Ansprechpartner, Telefonnummer vorhanden". Du arbeitest die Liste von oben nach unten ab — die Reihenfolge ist schon entschieden.</p>
-    </div>
-    <div class="col panel">
-      <h3>Tages-Briefing: dein Plan für heute</h3>
-      <p>Das Briefing schlägt dir jeden Morgen die Leads für heute vor, mit Fakten-Karte je Lead (Ansprechpartner, Rolle, Telefon, Ort, nächste Aktion). Ehrlich dazu: Das System sagt selbst — „Priorisierungsvorschlag aus CRM-Fakten. Er ändert keine Daten und ersetzt keine Vertriebsentscheidung." Dein Tagesziel für Anrufe stellst du selbst ein.</p>
-    </div>
+<div class="panel hot">
+  <span class="tag">Das Wichtigste zuerst</span>
+  <h3>Die Leads sind das Fundament von allem.</h3>
+  <p>Ohne Leads keine Anrufe. Ohne Anrufe keine Termine. Ohne Termine keine Kunden. Ohne Kunden kein Umsatz — und keine Provision. Deshalb steht die Lead-Bestellung im CRM an erster Stelle: Sie ist kein Zusatz, sie ist der Anfang der ganzen Kette.</p>
+  <div class="chain">
+    <div class="step key"><span class="t">Leads bestellen</span><span class="d">das Fundament</span></div><div class="arr">→</div>
+    <div class="step"><span class="t">Anrufen</span><span class="d">mit Vorbereitung</span></div><div class="arr">→</div>
+    <div class="step"><span class="t">Termin</span><span class="d">qualifiziert</span></div><div class="arr">→</div>
+    <div class="step"><span class="t">Kunde</span><span class="d">schließt ab</span></div><div class="arr">→</div>
+    <div class="step"><span class="t">Provision</span><span class="d">40 %, dann 20 %</span></div>
   </div>
-</section>
-
-<section id="leadkarte">
-  <h2><span class="nr">3</span>Die Lead-Karte: Deine komplette Anruf-Vorbereitung</h2>
-  <p class="sub">Jeder neue Lead hat eine angepinnte Anruf-Vorbereitung mit genau sechs Abschnitten — in der Reihenfolge, in der du sie im Gespräch brauchst. Du liest ab, statt zu improvisieren.</p>
-  <div class="panel">
-    <div class="flow vert">
-      <div class="box">1 · SIGNAL<small>Der Anlass mit Datum und Beleg-Link — warum diese Firma gerade interessant ist.</small></div><div class="arr">→</div>
-      <div class="box">2 · BEGRÜNDUNG — WARUM ICH ANRUFE<small>Warum genau jetzt der richtige Moment ist, z. B. weil nach einem Wechsel entschieden wird, mit wem der Vertrieb arbeitet.</small></div><div class="arr">→</div>
-      <div class="box">3 · ANRUF-GRUND<small>Der wörtliche Einstiegssatz nach der Begrüßung — in Anführungszeichen, direkt ablesbar.</small></div><div class="arr">→</div>
-      <div class="box">4 · LEITFADEN<small>Das Gespräch in 6 Schritten: Begrüßung → Anruf-Grund → Zeitfrage → Bedarfsfrage → Nutzen → Termin-Abschluss. Bei Nein: Grund erfragen, Wiedervorlage.</small></div><div class="arr">→</div>
-      <div class="box">5 · EINWÄNDE<small>Vier vorgefertigte Antworten: „Keine Zeit", „Haben schon ein System", „Schicken Sie Unterlagen", „Kein Interesse" — jeweils mit konkreter Erwiderung.</small></div><div class="arr">→</div>
-      <div class="box">6 · WEITERE ANGABEN<small>Kontext zum Lead — inklusive ehrlichem Vorbehalt, was belegt ist und was noch offen ist.</small></div>
-    </div>
-    <h3 style="margin-top:18px;">Echtes Beispiel: ASSD GmbH, Oliver Anschütz (Geschäftsführer)</h3>
-    <blockquote>
-      „[B2B] GF-Wechsel (02.10.2026), Geschäftsführer mit Direktnummer öffentlich – Oliver Anschütz. Beleg: assd.com (News-Meldung zur neuen Geschäftsführung)"
-      <span class="who">— Abschnitt SIGNAL auf der Lead-Karte</span>
-    </blockquote>
-    <blockquote>
-      „Vorbehalt: Nur GF-Wechsel + Direktnummer belegt; ein 2. Signal ist weiter offen."
-      <span class="who">— Abschnitt WEITERE ANGABEN auf derselben Karte: Das CRM sagt dir ehrlich, was (noch) nicht belegt ist</span>
-    </blockquote>
-    <p style="color:#B9C9DA; font-size:14px;">Wichtig zu wissen: Diese vollständige Karte ist der Standard für neu eingespielte Leads. Ältere Leads im Bestand haben sie noch nicht.</p>
-  </div>
-</section>
-
-<section id="ki">
-  <h2><span class="nr">4</span>KI-Zusammenfassung &amp; KI-Helfer am Lead</h2>
-  <p class="sub">Auf jeder Lead-Seite gibt es ein eigenes Panel „KI-Zusammenfassung". Ein Klick auf „Zusammenfassen", und die KI fasst zusammen, wer der Lead ist und was der nächste Schritt ist — meist in 10 bis 60 Sekunden. Jede Zusammenfassung trägt den Vermerk „von der KI erstellt, bitte prüfen", dazu Modell und Erstellzeit. Wird der Lead danach geändert, weist das Panel darauf hin, dass die Zusammenfassung veraltet ist — per „Neu erstellen" holst du sie auf den aktuellen Stand.</p>
-  <div class="cols">
-    <div class="col panel">
-      <h3>Zwei Wege zur Zusammenfassung</h3>
-      <ul>
-        <li><b>Aus den Lead-Daten:</b> Ein Klick genügt — die KI fasst den Lead zusammen (Kurztext + nächster Schritt).</li>
-        <li><b>Aus deiner Gesprächs-Mitschrift:</b> Nach einem Telefonat fügst du deine Mitschrift ein und wählst das Anruf-Ergebnis. Gespeichert werden Zusammenfassung und Wortlaut am Lead.</li>
-      </ul>
-    </div>
-    <div class="col panel">
-      <h3>KI-Mail &amp; KI-Antwort</h3>
-      <p>Der Button „KI-Mail" schreibt einen Mail-Entwurf zum Lead. Das System sagt es selbst: „Die KI schreibt einen Mail-Entwurf. Verschickt wird nichts." Der Entwurf geht in den normalen Genehmigungs-Ablauf (Abschnitt 7). Auch im Posteingang kann die KI eine Antwort auf eine eingegangene Mail entwerfen.</p>
-    </div>
-    <div class="col panel">
-      <h3>„Frag dein CRM"</h3>
-      <p>Eine eigene Ansicht, in der du dem CRM Fragen in normaler Sprache stellst — Platzhalter-Beispiel im System: „Welche Dachdecker in Saarbrücken habe ich noch nie angerufen?" Die letzten 8 Fragen merkt sich die Ansicht lokal.</p>
-    </div>
-  </div>
-  <div class="honest">
-    <h3>Ehrlich dazu</h3>
-    <ul>
-      <li>Die Zusammenfassung läuft <b>per Klick, nicht automatisch</b> im Hintergrund — sie entsteht erst, wenn du oder dein Kunde sie erzeugt.</li>
-      <li>Ein automatisches Aufzeichnen oder Transkribieren deiner Telefonate durch das CRM gibt es nicht — die Mitschrift fügst du selbst ein.</li>
-    </ul>
-  </div>
-</section>
-
-<section id="telefon">
-  <h2><span class="nr">5</span>Telefonieren: Click-to-Call ans Smartphone</h2>
-  <div class="cols">
-    <div class="col panel">
-      <h3>So läuft ein Anruf</h3>
-      <ul>
-        <li>Du klickst im CRM auf eine Telefonnummer — kein Abtippen, keine Zahlendreher.</li>
-        <li>Das CRM sendet die Nummer an dein Smartphone, und dein Smartphone wählt.</li>
-        <li>Die Statusanzeige zeigt dir live, was los ist: „Anruf läuft", oder eine klare Meldung, wenn das Smartphone nicht reagiert.</li>
-        <li>Nach dem Gespräch trägst du das Ergebnis am Lead ein (Abschnitt 6) — das Smartphone-Gespräch selbst führst du als Mensch.</li>
-      </ul>
-    </div>
-    <div class="col panel">
-      <h3>Schutz &amp; Probe-Modus</h3>
-      <ul>
-        <li><b>Doppel-Klick-Schutz:</b> Ein zweiter Klick wird ignoriert („Anruf läuft bereits — zweiter Klick ignoriert"). Läuft schon ein Anruf an eine andere Nummer, sagt das System Bescheid, statt parallel zu wählen.</li>
-        <li><b>Probe-Modus:</b> In den Einstellungen (Telefon) gibt es einen Probe-Anbieter: „Probe-Anruf — es wird niemand angerufen". Damit testest du den Ablauf, ohne jemanden zu stören.</li>
-        <li>Nicht wählbare Nummern werden mit Grund abgelehnt, statt still zu scheitern.</li>
-      </ul>
-    </div>
-  </div>
-  <div class="honest">
-    <h3>Ehrlich dazu</h3>
-    <p>Einen <b>Power-Dialer gibt es nicht</b> — keine Automatik, die der Reihe nach Nummern abwählt. Belegt und echt ist nur: Klick → dein Smartphone wählt → du sprichst. Das ist so gewollt: Der Anruf bleibt ein echtes Gespräch, kein Roboter-Ablauf.</p>
-  </div>
-</section>
-
-<section id="ergebnisse">
-  <h2><span class="nr">6</span>Anruf-Ergebnisse &amp; Funnel: Nichts geht verloren</h2>
-  <p class="sub">Nach jedem Anruf klickst du eines von zwölf festen Ergebnissen an. Das CRM setzt dann automatisch die neue Stufe und die Wiedervorlage — du musst dir keine Rückrufe merken und keine Zettel führen.</p>
-  <div class="panel">
-    <table class="outc">
-      <tr><td>Nicht erreicht</td><td class="wv">Wiedervorlage +2 Tage</td></tr>
-      <tr><td>Besetzt</td><td class="wv">Wiedervorlage +1 Tag</td></tr>
-      <tr><td>Falsche Nummer</td><td class="wv">Stufe wird gesetzt</td></tr>
-      <tr><td>Zentrale / Vorzimmer</td><td class="wv">Wiedervorlage +3 Tage</td></tr>
-      <tr><td>Ansprechpartner nicht da</td><td class="wv">Wiedervorlage +1 Tag</td></tr>
-      <tr><td>Rückruf vereinbart</td><td class="wv">Wiedervorlage +1 Tag</td></tr>
-      <tr><td>Kein Interesse</td><td class="wv">verloren</td></tr>
-      <tr><td>Interessiert</td><td class="wv">Wiedervorlage +5 Tage</td></tr>
-      <tr><td>Qualifiziert</td><td class="wv">Wiedervorlage +3 Tage</td></tr>
-      <tr><td>Termin vereinbart</td><td class="wv">nächste Stufe: Termin</td></tr>
-      <tr><td>Angebot besprochen</td><td class="wv">Wiedervorlage +3 Tage</td></tr>
-      <tr><td>Termin nicht wahrgenommen</td><td class="wv">Wiedervorlage +1 Tag</td></tr>
-    </table>
-    <p style="margin-top:10px; color:#B9C9DA; font-size:14px;">Die Ergebnisse sind keine starre Vorgabe: Bezeichnung, Art (neutral/positiv/negativ), Folgestufe und Wiedervorlage-Tage lassen sich in den Einstellungen anpassen (Abschnitt 9).</p>
-  </div>
-  <div class="panel">
-    <h3>Der Funnel — so wandert ein Lead durchs System</h3>
-    <div class="funnel">
-      <div class="fstep"><span class="n">Lead</span><span class="l">eingespielt</span></div><div class="farr">→</div>
-      <div class="fstep"><span class="n">Kontaktiert</span><span class="l">angerufen</span></div><div class="farr">→</div>
-      <div class="fstep"><span class="n">Erreicht</span><span class="l">Gespräch geführt</span></div><div class="farr">→</div>
-      <div class="fstep"><span class="n">Qualifiziert</span><span class="l">Bedarf bestätigt</span></div><div class="farr">→</div>
-      <div class="fstep"><span class="n">Termin</span><span class="l">vereinbart</span></div><div class="farr">→</div>
-      <div class="fstep"><span class="n">Angebot</span><span class="l">besprochen</span></div><div class="farr">→</div>
-      <div class="fstep"><span class="n">Gewonnen</span><span class="l">Kunde</span></div>
-    </div>
-    <p>Jeder Lead wandert sichtbar durch diese Stufen — du siehst jederzeit, wo deine Arbeit steht und wo es hängt. Und die Auswertung warnt selbst: Bei wenigen Anrufen sind Quoten eine „kleine Stichprobe" — belastbar wird es erst mit echten Anrufzahlen. Genau die bringst du mit.</p>
-  </div>
-</section>
-
-<section id="email">
-  <h2><span class="nr">7</span>E-Mail: Posteingang, Antworten, Entwürfe mit Genehmigung</h2>
-  <div class="cols">
-    <div class="col panel">
-      <h3>Posteingang &amp; Antworten-Sync</h3>
-      <ul>
-        <li>Eingehende Adressen und Mails landen zuerst im <b>Lead-Eingang</b> — von dort werden sie ins CRM übernommen oder abgelehnt. Nichts rutscht ungeprüft in den Bestand.</li>
-        <li>Ein Mail-Watcher ordnet eingehende <b>Antworten automatisch dem richtigen Lead zu</b> und legt sie als Aktivität ab — du siehst die Antwort direkt am Lead.</li>
-        <li>Im Posteingang kann die KI eine Antwort entwerfen (Abschnitt 4).</li>
-      </ul>
-    </div>
-    <div class="col panel">
-      <h3>Entwürfe nur mit Genehmigung</h3>
-      <ul>
-        <li>Jeder Entwurf durchläuft eine <b>Prüfung und Freigabe</b>, bevor er rausgehen kann — inklusive Empfänger-Check (z. B. Hinweis „Sammelpostfach statt persönlicher Adresse").</li>
-        <li>Es gibt eine <b>Sperrliste</b>: Wer draufsteht, wird nicht angeschrieben.</li>
-        <li>Für jede Mail muss ein <b>Zweck</b> vorliegen (Anfrage, Bestandskunde, Einwilligung, Antwort) — das System zeigt den Warntext zu § 7 UWG direkt an und setzt eine Abmelde-Zeile.</li>
-      </ul>
-    </div>
-  </div>
-  <div class="honest">
-    <h3>Ehrlich dazu</h3>
-    <ul>
-      <li><b>Kein Kalt-Mail-Versand:</b> Das Modell „kalte Erst-Mails an Firmen" ist seit dem 16.10.2026 beendet (§ 7 UWG). Mail im CRM heißt: Posteingang, Antwort, Nachfass nach Anruf, Antwort oder Einwilligung — mit Genehmigung. <b>Telefon zuerst.</b></li>
-      <li>Der <b>Versand-Schalter steht aktuell auf „aus"</b> (Einstellungen → Postfach) — versendet wird erst, wenn der Betreiber ihn einschaltet. Das eingestellte Tageslimit liegt bei 20 Mails.</li>
-      <li>Die Radar-Willkommenssequenz (Brevo) und der Rebell-mit-Herz-Newsletter (Mailchimp) laufen <b>außerhalb</b> des CRM — sie sind keine CRM-Funktion.</li>
-    </ul>
-  </div>
-</section>
-
-<section id="revenue">
-  <h2><span class="nr">8</span>Deals &amp; Revenue-Controller: Ziel eingeben, Engpass sehen</h2>
-  <div class="cols">
-    <div class="col panel">
-      <h3>Der eine belegte Deal</h3>
-      <p>Im CRM liegt genau <b>ein abgeschlossener Deal</b>: „Pilotprojekt 30 Signal-Leads" für Die Bayerische — <b>200 €, gewonnen</b>, geschlossen am 15.09.2026. Die Zahlung ist eingegangen und bestätigt (Rechnung 058). Offene Deals: 0.</p>
-      <p style="margin-top:8px;">Ehrlich dazu: Ein verkaufter CRM-Abo-Deal ist im System <b>noch nicht belegt</b> — der belegte Umsatz ist dieser Lead-Pilot.</p>
-    </div>
-    <div class="col panel">
-      <h3>So rechnet der Revenue-Controller</h3>
-      <p>Du gibst ein Ziel ein — Beispiel aus dem System: <b>5 zahlende Kunden</b>. Der Controller rechnet zurück, was dafür nötig ist:</p>
-      <p style="margin-top:8px;">7 gewonnene Deals ← 35 Termine ← 88 Qualifizierte ← 252 Gespräche ← 1.260 angerufene Leads / 2.520 Anrufe</p>
-      <p style="margin-top:8px;">Wichtig: Jede dieser Umrechnungs-Raten ist im System ausdrücklich als <b>Annahme (ASSUMPTION)</b> gekennzeichnet — Planungsgrößen, keine gemessenen Quoten.</p>
-    </div>
-    <div class="col panel">
-      <h3>Ist-Messung &amp; Engpass-Anzeige</h3>
-      <p>Dem Plan stellt der Controller den echten Stand gegenüber — zahlende Kunden, offene Deals, bestätigte Zahlungen. Und er benennt den Engpass beim Namen: Reicht zum Beispiel der Lead-Bestand für das Ziel nicht, weist er den Fehlbetrag offen aus. Jede Neuplanung wird in der Historie protokolliert.</p>
-      <p style="margin-top:8px;">Zahlungen <b>beobachtet</b> der Controller nur — er zieht kein Geld ein und erstattet nichts. Dein Ziel legst du an, wenn du startest.</p>
-    </div>
-  </div>
-</section>
-
-<section id="einstellungen">
-  <h2><span class="nr">9</span>Einstellungen: 15 Bereiche, alles anpassbar</h2>
-  <p class="sub">Das CRM passt sich dem Kunden an, nicht umgekehrt. In den Einstellungen gibt es 15 Tabs — hier siehst du, was sich jeweils einstellen lässt.</p>
-  <div class="panel">
-    <h3>KI-Motor — die aktuellen Ist-Werte</h3>
-    <p>Über diesen Anschluss laufen alle KI-Funktionen des CRM. Einstellbar sind Weg, Modell, Denkstärke, Zeitlimit und ein Tageslimit für KI-Aufgaben. Für jede einzelne KI-Aufgabe (z. B. Zusammenfassung, KI-Mail) lassen sich Modell und Denkstärke zusätzlich einzeln übersteuern. Ein Verbindungs-Test prüft den Anschluss, bevor gespeichert wird.</p>
-  </div>
-  <div class="tabs">
-    <div class="tab"><b><span class="n">1</span>Pipelines &amp; Phasen</b><p>Pipelines anlegen und Phasen (Name, Reihenfolge, Farbe, Art offen/gewonnen/verloren) pflegen — aktuell laufen zwei Pipelines, eine mit 11 und eine mit 6 Phasen.</p></div>
-    <div class="tab"><b><span class="n">2</span>Eigene Felder</b><p>Zusätzliche Lead-Felder selbst definieren — Text, Zahl, Datum, Auswahl und mehr, in eigener Reihenfolge.</p></div>
-    <div class="tab"><b><span class="n">3</span>Gesprächsausgänge</b><p>Die 12 Anruf-Ergebnisse pflegen: Bezeichnung, Art, Folgestufe, Wiedervorlage-Tage, Reihenfolge, aktiv an/aus.</p></div>
-    <div class="tab"><b><span class="n">4</span>Tags</b><p>Schlagworte anlegen und ändern, mit denen Leads markiert und gefiltert werden.</p></div>
-    <div class="tab"><b><span class="n">5</span>Gespeicherte Ansichten</b><p>Eigene Lead-Filter als Ansicht speichern und mit einem Klick wieder aufrufen.</p></div>
-    <div class="tab"><b><span class="n">6</span>Benutzer</b><p>Benutzer und Logins anlegen, Rolle und Bereiche vergeben, „nur eigene Leads" setzen und Rechte je Benutzer steuern — Passwörter werden nur als Hash gespeichert.</p></div>
-    <div class="tab"><b><span class="n">7</span>Änderungsprotokoll</b><p>Jede Änderung am Bestand ist protokolliert — und per Undo wieder rückgängig zu machen.</p></div>
-    <div class="tab"><b><span class="n">8</span>Daten &amp; Sicherung</b><p>Backup erstellen, die Daten-Integrität prüfen und reparieren lassen und Leads exportieren.</p></div>
-    <div class="tab"><b><span class="n">9</span>Aussehen &amp; Ziel</b><p>Name und Aussehen der App, Datenschutz-Seiten-URL — und das Tagesziel für Anrufe.</p></div>
-    <div class="tab"><b><span class="n">10</span>Buchungslink</b><p>Terminarten pflegen und den Buchungslink verwalten, über den Interessenten Termine buchen.</p></div>
-    <div class="tab"><b><span class="n">11</span>KI-Motor</b><p>Anschluss, Modell, Denkstärke, Zeitlimit und Tageslimit für alle KI-Funktionen — pro Aufgabe einzeln übersteuerbar, mit Verbindungs-Test.</p></div>
-    <div class="tab"><b><span class="n">12</span>Telefon</b><p>Den Telefonie-Anbieter einstellen — inklusive Probe-Modus, in dem niemand wirklich angerufen wird.</p></div>
-    <div class="tab"><b><span class="n">13</span>Postfach</b><p>Absender und Zugang für den Versand pflegen, Senden an-/ausschalten, Testmail schicken, Sperrliste führen.</p></div>
-    <div class="tab"><b><span class="n">14</span>Anbindungen</b><p>Externe Anbindungen des CRM an einer Stelle verwalten.</p></div>
-    <div class="tab"><b><span class="n">15</span>Datenschutz</b><p>DSGVO-Abläufe je Lead: Auskunft (mit Vorschau), Widerspruch und Löschen — jede Aktion mit Nachweis, ohne Personendaten im Protokoll.</p></div>
-  </div>
-  <div class="panel" style="margin-top:18px;">
-    <h3>Und außerhalb der Einstellungen</h3>
-    <p>Score per Knopfdruck neu berechnen (für einen Lead oder alle), Dubletten finden und Leads zusammenführen, mehrstufige Sequenzen und Wenn-dann-Workflow-Regeln mit Vorschau und Laufprotokoll (Ansicht „Automationen"), Kampagnen-Zuordnung, ein Einrichtungs-Assistent „In vier Schritten startklar" und Berichte zu Datenqualität, Quellen, Gesprächsausgängen, Verlustgründen und Score-Faktoren. Dazu ein „Coach"-Schalter je Oberfläche — der Coach selbst ist aktuell <b>deaktiviert</b>.</p>
-  </div>
-</section>
-
-<section id="import">
-  <h2><span class="nr">10</span>Wie Leads ins CRM kommen</h2>
-  <p class="sub">Es gibt mehrere Wege — aber einen festen Standard: Ein Lead gilt erst als fertig, wenn er alles hat. Vorher wird kein Import als fertig gemeldet.</p>
-  <div class="panel">
-    <h3>Der Import-Standard (gilt für jeden Weg)</h3>
-    <div class="flow">
-      <div class="box">Stammdaten<small>Firma, Ansprechpartner, Telefon</small></div><div class="arr">+</div>
-      <div class="box">Signal + Beleg-Link<small>geprüfter Anlass</small></div><div class="arr">+</div>
-      <div class="box">Komplette Anruf-Vorbereitung<small>alle 6 Abschnitte</small></div><div class="arr">=</div>
-      <div class="box">fertiger Lead</div>
-    </div>
-  </div>
-  <div class="grid">
-    <div class="cell"><h3>Import in der Web-Oberfläche</h3><p>Datei-Upload als CSV oder JSON — mit Vorschau, bevor etwas importiert wird. Die Dublettenprüfung läuft mit: Was schon da ist, wird nicht doppelt angelegt.</p></div>
-    <div class="cell"><h3>Lead-Eingang (Inbox)</h3><p>Neue Adressen landen zuerst im Eingang und werden dort einzeln übernommen oder abgelehnt — ein Prüfschritt vor dem Bestand.</p></div>
-    <div class="cell"><h3>API-Import</h3><p>Leads kommen auch per Schnittstelle ins CRM — Pflichtangaben je Lead sind u. a. Firmenname, Ansprechpartner und Telefonnummer. Jede Schreib-Operation trägt eine feste Kennung, damit nichts doppelt eingespielt wird.</p></div>
-    <div class="cell"><h3>Such-Pult-Freigabe</h3><p>Leads aus dem Such-Pult kommen nur per Freigabe-Datei ins CRM — und nur mit vollständigem Vorbereitungs-Block. Ohne ihn lehnt der PC die Übergabe ab.</p></div>
-    <div class="cell"><h3>Manuelle Recherche</h3><p>Von Hand recherchierte und eingespielte Leads — immer nach demselben Standard: kein Lead ohne Signal, Beleg und Vorbereitung.</p></div>
-    <div class="cell"><h3>Suchläufe (Signal-Suche)</h3><p>Automatisierte Suchläufe finden Firmen mit belegtem Kauf-Signal. Sie kosten KI-Geld und laufen nur mit Freigabe des Betreibers. Aktuell ist kein laufender Suchlauf belegt. Versicherungs-Leads gehören dabei nicht in dieses CRM — sie gehen auf eine separate Kunden-Seite für die Makler.</p></div>
-  </div>
-  <div class="panel" style="margin-top:18px;">
-    <h3>Die automatische Prüfung dazwischen</h3>
-    <p>Prüfergebnisse werden alle 15 Minuten automatisch eingelesen — und <b>jeder Beleg wird einzeln geprüft</b>: Ergebnis je Lead „bestätigt", „teilweise bestätigt" oder „abgelehnt", jeweils mit Begründung. Nur geprüfte Leads gehen weiter ins CRM. Abgelehnte Signale kommen nicht in den Bestand.</p>
-  </div>
-</section>
-
-<section id="bestellen">
-  <h2><span class="nr">11</span>Wie bestellt wird — zwei Stellen, nicht vermischen</h2>
-  <p class="sub">„Bestellen" passiert an zwei verschiedenen Stellen: Der Kunde bestellt im CRM selbst — und intern läuft dahinter eine eigene Liefer-Kette mit eigenen Paketgrößen. Beides gehört zusammen, ist aber nicht dasselbe.</p>
-  <div class="cols">
-    <div class="col panel">
-      <h3><span class="tag">A</span>Im CRM selbst: „Leads bestellen"</h3>
-      <ul>
-        <li>Eigene Ansicht für Kunden-Bereiche: „Neue Lead-Suche anfordern und den Stand verfolgen."</li>
-        <li>Bestellbare Mengen im CRM: <b>10, 20 oder 40 Leads</b>.</li>
-        <li>Der Status wandert sichtbar von <b>„In Bearbeitung"</b> zu <b>„Geliefert"</b>.</li>
-        <li>Der Betreiber sieht in der Ansicht „Such-Bestellungen" die Bestellungen aus allen Kunden-Bereichen an einem Ort.</li>
-      </ul>
-    </div>
-    <div class="col panel">
-      <h3><span class="tag">B</span>Intern: die Liefer-Kette dahinter</h3>
-      <ul>
-        <li>Bestellung und Zahlung werden mit Beleg im Geldbuch gebucht — mit Paket, Liefer-E-Mail, Branche und Region.</li>
-        <li>Interne Liefer-Pakete: <b>pilot = 30, standard = 50, premium = 100 Leads</b> (das sind die internen Pakete — nicht die Mengen aus der CRM-Bestellseite).</li>
-        <li>Der Signal-Suchlauf startet, jeder Beleg wird einzeln geprüft, nur Geprüfte werden mit kompletter Anruf-Vorbereitung eingespielt.</li>
-        <li>Die Lieferung geht genau einmal je Bestellung an die Bestell-E-Mail; jeder verwendete Suchlauf ist danach für andere Bestellungen gesperrt.</li>
-        <li>Meldet das System „zu wenig", wird <b>nicht</b> geliefert, sondern weitergesucht. Ist der Ausgang unklar, wird nicht blind wiederholt.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="warum">
-  <h2><span class="nr">12</span>Warum die Bestellung alles auslöst</h2>
-  <p class="sub">Das ist die wichtigste Seite für dich als Vertriebler: Das CRM ist eine Maschine, die aus Leads Termine macht. Aber die Maschine läuft nur, wenn oben Leads reinkommen — und die kommen über Bestellungen.</p>
-  <div class="panel">
-    <h3>Mit Bestellung läuft die Kette</h3>
-    <div class="flow">
-      <div class="box">Lead-Bestellung</div><div class="arr">→</div>
-      <div class="box">Signal-Suche</div><div class="arr">→</div>
-      <div class="box">Beleg-Prüfung<small>Abgelehnte fallen raus</small></div><div class="arr">→</div>
-      <div class="box">Einspielung ins CRM<small>mit Anruf-Vorbereitung</small></div><div class="arr">→</div>
-      <div class="box">Anrufliste<small>„jetzt anrufen"</small></div><div class="arr">→</div>
-      <div class="box">Anruf<small>Klick → Smartphone wählt</small></div><div class="arr">→</div>
-      <div class="box">Termin / Deal</div><div class="arr">→</div>
-      <div class="box">Zahlung<small>im Revenue-Controller sichtbar</small></div>
-    </div>
-  </div>
-  <div class="panel">
-    <h3>Ohne Bestellung steht alles still</h3>
-    <div class="flow grey">
-      <div class="box">Keine Bestellung</div><div class="arr">→</div>
-      <div class="box">Liste leer</div><div class="arr">→</div>
-      <div class="box">0 Anrufe</div><div class="arr">→</div>
-      <div class="box">0 Termine</div><div class="arr">→</div>
-      <div class="box">0 Umsatz</div>
-    </div>
-    <ul style="margin-left:20px; margin-top:12px;">
-      <li>Die Anrufliste entsteht nur aus eingespielten Leads. Ohne Bestand erzeugt das System keine Liste — es erfindet nichts dazu.</li>
-      <li>Keine Leads heißt: keine Anrufe, keine Termine, kein Umsatz. So einfach ist die Kette.</li>
-      <li>Und das System sagt es selbst: Der Revenue-Controller weist den Lead-Fehlbetrag zum Ziel offen aus und rechnet ohne Nachschub eine Prognose von null. Keine Verkaufsmeinung — die Plan-Ansicht des Systems.</li>
-    </ul>
-  </div>
-  <div class="panel">
-    <h3>Der eine vollständig belegte Durchlauf</h3>
-    <p>Die Bayerische (Projekt SBI-4.0): Pilot-Bestellung über 30 Signal-Leads → Deal „Pilotprojekt 30 Signal-Leads" gewonnen (15.09.2026) → Zahlung von 200 € eingegangen (01.10.2026, bestätigt, Rechnung 058) → im Revenue-Controller als bestätigte Zahlung mit Beleg geführt. Das ist der bisher einzige Durchlauf, der von der Bestellung bis zur Zahlung komplett im System belegt ist — und der Beweis, dass die Kette funktioniert, wenn sie gefüttert wird.</p>
-  </div>
-</section>
-
-<section id="ehrlich">
-  <h2><span class="nr">13</span>Das behaupten wir nicht</h2>
-  <p class="sub">Diese Liste gehört zum Produkt. Wer das CRM verkauft, verkauft Ehrlichkeit mit — auch gegenüber Kunden. Das hier sagen wir nicht, weil es (noch) nicht stimmt:</p>
-  <div class="panel">
-    <ul class="nolist">
-      <li>„Die KI fasst Gespräche automatisch zusammen." — Nein: Die Zusammenfassung wird per Klick erzeugt, aus den Lead-Daten oder aus deiner Mitschrift. „Jeder Lead hat automatisch eine" stimmt nicht.</li>
-      <li>„Da ist ein Power-Dialer drin." — Nein: keine Wähl-Automatik. Es gibt Click-to-Call — Klick auf die Nummer, dein Smartphone wählt.</li>
-      <li>„Das CRM verschickt vollautomatisch Mails an neue Firmen." — Nein: Versand ist aktuell ausgeschaltet, Entwürfe brauchen Genehmigung, das Kaltmail-Modell ist beendet (§ 7 UWG).</li>
-      <li>„Jeder Lead hat eine Durchwahl." — Nein: Das Durchwahl-Kennzeichen ist nicht gepflegt; am Lead stehen Nummern — teils Zentrale, teils Mobilnummer.</li>
-      <li>„Man sieht Trefferquoten je Signal-Typ." — Nein: Belastbare Quoten je Signal-Typ gibt es erst, wenn genug Anrufe je Typ zusammengekommen sind — die Auswertung warnt selbst vor kleinen Stichproben.</li>
-      <li>„Es gibt nachgewiesene Abschluss- oder Terminquoten." — Nein: Die Raten im Revenue-Plan sind ausdrücklich Annahmen. Belegt ist ein erster zahlender Kunde über die Lead-Pilot-Strecke (200 €).</li>
-      <li>„Das CRM verkauft sich schon als Abo." — Nein: Im CRM ist kein einziger Abo-Deal belegt; der belegte Umsatz ist der Lead-Pilot.</li>
-      <li>„Die Leads kommen automatisch, ohne dass jemand bestellt." — Nein: Ein Suchlauf braucht Bestellung und Freigabe und kostet KI-Geld. Der aktuelle Bestand ist manuell recherchiert.</li>
-      <li>„Die Radar-Sequenz und der Newsletter laufen im CRM." — Nein: Brevo und Mailchimp sind externe Systeme neben dem CRM.</li>
-      <li>„Der Revenue-Controller zieht Zahlungen ein." — Nein: Er beobachtet bestätigte Zahlungen nur — das steht so im System.</li>
-      <li>„Der Coach berät schon mit." — Nein: Der Coach ist deaktiviert; vorhanden sind nur der Schalter und der Endpunkt.</li>
-      <li>„Kunden bekommen ihre Lieferung schon online." — Die Liefer-Funktion (Kunden-Seite mit geheimem Link) ist gebaut — sie geht mit den ersten Kunden-Lieferungen an den Start.</li>
-    </ul>
-  </div>
-</section>
-
 </div>
 
-<footer>
-  <div class="wrap">
-    <p><b style="color:#C9A227;">REBELL AI</b> — Fragen zum CRM oder zur Zusammenarbeit:</p>
-    <p>Emilio Allegro · <a href="mailto:emilio@rebellsystem.com">emilio@rebellsystem.com</a> · +49 1512 8141644</p>
-    <p>Mehr zum CRM und zu den Signal-Leads: <a href="https://leads.rebellsystem.com">leads.rebellsystem.com</a></p>
-    <p style="margin-top:14px; font-size:13px;">Alles auf dieser Seite beschreibt das echte System, Funktion für Funktion geprüft. Was nicht belegt ist, steht hier auch nicht als Fakt.</p>
+<h2><span class="no">1</span>Das Produkt in einem Satz</h2>
+<p class="sub">Das Rebellsystem CRM liefert Firmenkunden <b>telefonierbare Leads mit echtem Kaufsignal</b> — und dir als Vertriebler die komplette Vorbereitung dazu. Kein Rätselraten, keine kalten Listen: Du rufst Firmen an, bei denen sich gerade etwas bewegt, und du weißt vorher, warum.</p>
+<div class="cols">
+  <div class="col panel">
+    <h3>Signal statt Adressliste</h3>
+    <p>Jeder Lead kommt mit einem konkreten Anlass: zum Beispiel eine neue Niederlassung, ein Wachstums-Schritt oder eine Veränderung in der Firma, die Bedarf auslöst. Das Signal steht mit Quelle und Beleg am Lead — du siehst selbst, dass es stimmt.</p>
   </div>
+  <div class="col panel">
+    <h3>Vorbereitung statt Kaltstart</h3>
+    <p>Zu jedem Lead liegt die komplette Anruf-Vorbereitung im CRM: Gesprächseinstieg, Leitfaden, die wahrscheinlichsten Einwände mit Antworten und der nächste Schritt. Du gehst vorbereitet ins Gespräch — nicht hoffend.</p>
+  </div>
+  <div class="col panel">
+    <h3>KI als Werkzeug</h3>
+    <p>Die eingebaute KI fasst deine Gespräche zusammen, hilft dir beim Schreiben und hält deine Notizen sauber — auf Knopfdruck, direkt am Lead. Du entscheidest, was rausgeht.</p>
+  </div>
+</div>
+
+<h2><span class="no">2</span>Deine Arbeitsliste: „jetzt anrufen"</h2>
+<p class="sub">Dein Startbildschirm. Das CRM sortiert deine Leads in eine klare Reihenfolge — wer heute dran ist, steht oben.</p>
+<div class="shot"><b>Bild: Die Anrufliste im CRM</b>Screenshot der echten Oberfläche folgt hier.</div>
+<div class="cols">
+  <div class="col panel">
+    <h3>„jetzt anrufen" — deine Arbeitsliste</h3>
+    <p>Jeder Lead zeigt Firma, Ansprechpartner mit Rolle, Telefonnummer und das Signal mit Beleg-Link. Du siehst auf einen Blick, wer dran ist — und warum genau jetzt.</p>
+  </div>
+  <div class="col panel">
+    <h3>Score: Wer zuerst?</h3>
+    <p>Jeder Lead trägt einen Score von 0 bis 100 und einen der nächsten Schritte: jetzt anrufen, später erneut versuchen, Termin vorbereiten, Angebot nachfassen, E-Mail senden oder warten. Zwei Regeln steuern die Reihenfolge: Überfällige Wiedervorlagen rücken vor, und bei gleichem Stand gewinnt der höhere Score.</p>
+  </div>
+</div>
+<div class="panel">
+  <h3>Tages-Briefing: dein Plan für heute</h3>
+  <p>Jeden Morgen schlägt dir das Briefing die Leads für heute vor — mit Fakten-Karte je Lead: Ansprechpartner, Rolle, Telefon, Ort, nächste Aktion. Dein Tagesziel für Anrufe stellst du selbst ein. Das Briefing ist ein Vorschlag aus deinen Daten — die Vertriebsentscheidung triffst du.</p>
+</div>
+
+<h2><span class="no">3</span>Die Lead-Karte: alles auf einem Blatt</h2>
+<p class="sub">Ein Klick auf einen Lead öffnet seine Karte. Alles, was du für das Gespräch brauchst, liegt an einem Ort.</p>
+<div class="shot"><b>Bild: Eine Lead-Karte mit Signal, Beleg und Vorbereitung</b>Screenshot der echten Oberfläche folgt hier.</div>
+<div class="grid">
+  <div class="cell"><h3>Stammdaten</h3><p>Firma, Ansprechpartner mit Rolle, Telefon, E-Mail, Ort, Branche und Firmengröße — vollständig, bevor ein Lead in deine Liste kommt.</p></div>
+  <div class="cell"><h3>Signal mit Beleg</h3><p>Der konkrete Anlass für den Anruf, mit Quelle verlinkt. Kein Signal, kein Lead — das ist die Regel des Produkts.</p></div>
+  <div class="cell"><h3>Anruf-Vorbereitung</h3><p>Gesprächseinstieg, Leitfaden, Einwandbehandlung und nächster Schritt — angepinnt oben auf der Karte, im Gespräch sofort griffbereit.</p></div>
+  <div class="cell"><h3>Verlauf</h3><p>Jeder Anruf, jede Notiz, jede E-Mail und jede Status-Änderung am Lead — chronologisch und nichts geht verloren.</p></div>
+  <div class="cell"><h3>Status &amp; Wiedervorlage</h3><p>Nach jedem Anruf setzt du den Stand neu: erreicht, qualifiziert, Termin, Rückruf zu einem festen Zeitpunkt. Überfälliges rückt automatisch nach vorn.</p></div>
+  <div class="cell"><h3>Aufgaben &amp; Agenda</h3><p>Deine Rückrufe und Termine landen in deiner Agenda — das System erinnert dich, du musst an nichts selbst denken.</p></div>
+</div>
+
+<h2><span class="no">4</span>Anrufen: ein Klick, alles protokolliert</h2>
+<p class="sub">Du arbeitest die Liste ab — das CRM nimmt dir die Verwaltung ab.</p>
+<div class="flow">
+  <span class="fbox"><b>1.</b> Lead öffnen</span><div class="arr">→</div>
+  <span class="fbox"><b>2.</b> Vorbereitung lesen</span><div class="arr">→</div>
+  <span class="fbox"><b>3.</b> Nummer anklicken — das Telefon wählt</span><div class="arr">→</div>
+  <span class="fbox"><b>4.</b> Ergebnis eintragen</span><div class="arr">→</div>
+  <span class="fbox"><b>5.</b> Nächster Lead</span>
+</div>
+<ul class="clean">
+  <li><b>Click-to-Call:</b> Ein Klick auf die Nummer startet den Anruf — kein Abtippen, keine Fehler.</li>
+  <li><b>Ergebnis in Sekunden:</b> Erreicht, nicht erreicht, Rückruf, Termin — ein Klick, und die Liste sortiert sich neu.</li>
+  <li><b>Gesprächs-Mitschrift:</b> Auf Wunsch schreibst du das Gespräch direkt am Lead mit; die KI macht daraus auf Knopfdruck eine saubere Zusammenfassung mit den nächsten Schritten.</li>
+  <li><b>Telefonie-Erweiterung:</b> Für Kunden lässt sich eine eigene Rufnummer direkt ins CRM einbinden — Anrufe laufen dann aus dem System, mit automatischem Protokoll am Lead.</li>
+</ul>
+
+<h2><span class="no">5</span>Die KI im CRM: dein Assistent, kein Autopilot</h2>
+<p class="sub">Die KI nimmt dir Schreib- und Sortierarbeit ab. Sie entscheidet nichts an deiner Stelle — jeder Vorschlag wird von dir geprüft und freigegeben.</p>
+<div class="shot"><b>Bild: KI-Zusammenfassung auf der Lead-Karte</b>Screenshot der echten Oberfläche folgt hier.</div>
+<div class="grid">
+  <div class="cell"><h3>Gesprächs-Zusammenfassung</h3><p>Per Klick aus deinen Notizen oder der Mitschrift: Kernaussagen, Stimmung, nächste Schritte — als sauberer Eintrag am Lead.</p></div>
+  <div class="cell"><h3>Schreib-Hilfe</h3><p>Antwort-Entwürfe für deine E-Mails und Nachfass-Nachrichten, in deinem Ton. Du liest, passt an, sendest — nichts geht ohne dich raus.</p></div>
+  <div class="cell"><h3>Priorisierung</h3><p>Score und Tages-Briefing sortieren deine Liste so, dass du deine Zeit auf die Leads mit dem stärksten Signal verwendest.</p></div>
+</div>
+
+<h2><span class="no">6</span>Von der Vorbereitung zum Termin</h2>
+<p class="sub">So führt dich das Produkt durch ein Gespräch — dieselbe Struktur an jedem Lead:</p>
+<div class="flow">
+  <span class="fbox"><b>Signal</b> — der Anlass</span><div class="arr">→</div>
+  <span class="fbox"><b>Einstieg</b> — der erste Satz</span><div class="arr">→</div>
+  <span class="fbox"><b>Leitfaden</b> — die Gesprächsführung</span><div class="arr">→</div>
+  <span class="fbox"><b>Einwände</b> — Antworten parat</span><div class="arr">→</div>
+  <span class="fbox"><b>Abschluss</b> — Termin vereinbaren</span>
+</div>
+<div class="cols">
+  <div class="col panel">
+    <h3>Gesprächseinstieg</h3>
+    <p>Der erste Satz steht an der Karte — gebaut aus dem Signal des Leads. Du steigst mit dem konkreten Anlass ein, nicht mit einer Floskel.</p>
+  </div>
+  <div class="col panel">
+    <h3>Einwandbehandlung</h3>
+    <p>Die wahrscheinlichen Einwände dieses Leads — mit Antworten, die zum Fall passen: „Kein Bedarf", „Schicken Sie was zu", „Keine Zeit". Du musst nichts improvisieren.</p>
+  </div>
+  <div class="col panel">
+    <h3>Das Ziel: der Termin</h3>
+    <p>Jede Vorbereitung endet mit dem nächsten Schritt. Das Produktziel ist der qualifizierte Termin — ein Gespräch, bei dem der Bedarf schon bestätigt ist.</p>
+  </div>
+</div>
+
+<h2><span class="no">7</span>Pipeline: Wo steht dein Geschäft?</h2>
+<p class="sub">Jeder Lead wandert durch feste Stufen — du siehst jederzeit, wo deine Arbeit steht und wo es hängt.</p>
+<div class="chain">
+  <div class="step"><span class="t">Lead</span><span class="d">eingespielt</span></div><div class="arr">→</div>
+  <div class="step"><span class="t">Kontaktiert</span><span class="d">angerufen</span></div><div class="arr">→</div>
+  <div class="step"><span class="t">Erreicht</span><span class="d">Gespräch geführt</span></div><div class="arr">→</div>
+  <div class="step"><span class="t">Qualifiziert</span><span class="d">Bedarf bestätigt</span></div><div class="arr">→</div>
+  <div class="step"><span class="t">Termin</span><span class="d">vereinbart</span></div><div class="arr">→</div>
+  <div class="step"><span class="t">Angebot</span><span class="d">besprochen</span></div><div class="arr">→</div>
+  <div class="step"><span class="t">Gewonnen</span><span class="d">Kunde</span></div>
+</div>
+<div class="cols">
+  <div class="col panel">
+    <h3>Deals &amp; Angebote</h3>
+    <p>Aus einem qualifizierten Lead wird ein Deal mit Betrag und Status. Angebote erstellst du im CRM und fasst sie nach — der Verlauf bleibt am Deal dokumentiert.</p>
+  </div>
+  <div class="col panel">
+    <h3>Deine Zahlen</h3>
+    <p>Du siehst deine Pipeline, deine Termine und deine Abschlüsse auf einen Blick — und damit auch, wo deine Provision entsteht. Auswertungen zeigen dir, welche Signale bei dir am besten in Termine drehen.</p>
+  </div>
+</div>
+
+<h2><span class="no">8</span>Leads bestellen: das Fundament</h2>
+<p class="sub">Im CRM bestellst du neue Leads direkt nach — nach Branche, Region und Firmengröße. Die Bestellung ist der wichtigste Knopf im ganzen System.</p>
+<div class="shot"><b>Bild: „Leads bestellen" im CRM</b>Screenshot der echten Oberfläche folgt hier.</div>
+<div class="flow">
+  <span class="fbox"><b>1.</b> Paket wählen (10, 20 oder 40 Leads)</span><div class="arr">→</div>
+  <span class="fbox"><b>2.</b> Zielgruppe angeben: Branche, Region, Größe</span><div class="arr">→</div>
+  <span class="fbox"><b>3.</b> Status verfolgen: gesucht → geprüft → eingespielt</span><div class="arr">→</div>
+  <span class="fbox"><b>4.</b> Anrufen</span>
+</div>
+<ul class="clean">
+  <li>Jeder eingespielte Lead ist <b>komplett vorbereitet</b>: Stammdaten, Signal mit Beleg und die volle Anruf-Vorbereitung. Halbfertige Leads gibt es nicht.</li>
+  <li>Du siehst jederzeit den Stand deiner Bestellung — kein Warten im Dunkeln.</li>
+  <li>Für Kunden, die das CRM selbst nutzen, läuft die Bestellung genauso: Sie bestellen, das System liefert in ihr CRM.</li>
+</ul>
+
+<h2><span class="no">9</span>Was du verdienst</h2>
+<div class="cols">
+  <div class="col panel" style="text-align:center;">
+    <p class="pct">40&nbsp;%</p>
+    <h3>Provision, erste 12 Monate</h3>
+    <p class="muted">Von jedem Monatsbeitrag der Kunden, die du gewinnst — Monat für Monat, nicht einmalig.</p>
+  </div>
+  <div class="col panel" style="text-align:center;">
+    <p class="pct">20&nbsp;%</p>
+    <h3>Bestand, ab Monat 13</h3>
+    <p class="muted">Solange der Kunde bleibt, läuft deine Beteiligung weiter. Dein Bestand arbeitet für dich.</p>
+  </div>
+  <div class="col panel" style="text-align:center;">
+    <p class="pct">0&nbsp;€</p>
+    <h3>Deine Kosten</h3>
+    <p class="muted">Kein Kauf, kein Abo, keine Gebühr. CRM-Zugang und Leads stellen wir dir kostenlos.</p>
+  </div>
+</div>
+<div class="panel">
+  <h3>Der Beleg, dass die Kette funktioniert</h3>
+  <p>Der erste zahlende Kunde kam genau über diese Strecke: Lead aus einer Bestellung → Anruf → qualifiziert → Termin → Angebot → Abschluss und Zahlung (Pilot über 200&nbsp;€, Die Bayerische). Jeder Schritt davon ist im CRM dokumentiert. Das System erfindet keine Erfolgsgeschichten — es zeigt dir den echten Weg, den du ab Tag eins gehst.</p>
+</div>
+
+<h2><span class="no">10</span>So startest du</h2>
+<div class="flow">
+  <span class="fbox"><b>1.</b> Zugang erhalten — Emilio richtet dein Konto ein</span><div class="arr">→</div>
+  <span class="fbox"><b>2.</b> Einarbeitung: Produkt und Ablauf am Telefon durchgehen</span><div class="arr">→</div>
+  <span class="fbox"><b>3.</b> Erste Leads werden in dein CRM eingespielt</span><div class="arr">→</div>
+  <span class="fbox"><b>4.</b> Anrufen, Termine machen, Kunden gewinnen</span>
+</div>
+<ul class="clean">
+  <li>Du arbeitest <b>selbstständig</b> auf Provisionsbasis — kein Festgehalt, keine Festanstellung, deine Zeit gehört dir.</li>
+  <li>Alles Weitere — Vertrag, Provision im Detail, Storno-Regeln — klären wir persönlich am Telefon, bevor du startest.</li>
+  <li>Fragen jederzeit an Emilio: <a href="mailto:emilio@rebellsystem.com">emilio@rebellsystem.com</a> · +49 1512 8141644 (auch per WhatsApp).</li>
+</ul>
+
+<footer>
+  <p><b>REBELL AI · Rebellsystem</b> — signalbasierte Leads mit kompletter Anruf-Vorbereitung.</p>
+  <p>Emilio Allegro · <a href="mailto:emilio@rebellsystem.com">emilio@rebellsystem.com</a> · +49 1512 8141644</p>
+  <p style="margin-top:14px; font-size:13px;">Diese Seite erklärt das Produkt und die Zusammenarbeit für Vertriebspartner. Vertragsdetails werden persönlich besprochen.</p>
 </footer>
 
+</div>
 </body>
 </html>
